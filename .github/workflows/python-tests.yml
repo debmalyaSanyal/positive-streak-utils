@@ -22,4 +22,7 @@ jobs:
         run: pip install pytest
 
       - name: Run tests
-        run: pytest
+        run: |
+          # Add the root directory to PYTHONPATH so imports work
+          export PYTHONPATH=$PYTHONPATH:$(pwd)
+          pytest
