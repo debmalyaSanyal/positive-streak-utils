@@ -1,8 +1,8 @@
-# streak.py
+# streak_utils.py
 
 from typing import List
 
-def longest_positive_streak(numbers: List[int]) -> int:
+def max_positive_run(numbers: List[int]) -> int:
     longest = 0
     current = 0
     for n in numbers:
